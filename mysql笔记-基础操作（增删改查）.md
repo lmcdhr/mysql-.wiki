@@ -4,7 +4,7 @@
 * link: http://blog.csdn.net/anxpp/article/details/51284106
 ## 2. 数据库基础操作
 * 数据库登录退出
-** **数据库登录：mysql -ulmc -pluomucheng**
-** **数据库退出：exit;/quit;/ctrl+d**
-** 显示时间，版本：select version();   select now();
-** **显示所有数据库： show databases;**
+* * **数据库登录：mysql -ulmc -pluomucheng**
+* * **数据库退出：exit;/quit;/ctrl+d**
+* * 显示时间，版本：select version();   select now();
+* * **显示所有数据库： show databases;**
