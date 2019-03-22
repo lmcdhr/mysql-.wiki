@@ -20,5 +20,5 @@
 * 查看所有数据表：show tables;
 * **创建表：create table xxxx (id int primary key not null auto_increment,name varchar(30));**
           （建立了有两个变量id 和name的表格，其中id为主键，不可为空，类型int，自动增长，name为varchar类型）
-    **auto_increment: 自动增长；not null：不为空；primary key：为主键；default：默认值；decimal（5,2）一共五位，其中小数2位，整 
-    数5位；enum("male","female") default"male"：枚举类型，可选为男或女，默认值为男**
+* **变量定义：auto_increment: 自动增长；not null：不为空；primary key：为主键；default：默认值；decimal（5,2）一共五位，其中小数2 
+  位，整数5位；enum("male","female") default"male"：枚举类型，可选为男或女，默认值为男**
