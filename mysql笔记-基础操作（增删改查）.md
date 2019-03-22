@@ -9,10 +9,15 @@
 ### (2)数据库信息查看
 * 显示时间，版本：select version();   select now();
 * **显示所有数据库： show databases;**
-### (3)数据库操作
+### (3)数据库操作（database）
 * **创建数据库: create database xxxx charset=utf8;**(charset为默认，可不写)
 * 查看创建的数据库:（可查看外键索引等信息） show create database xxxx;
 * 查看当前使用的数据库: select database();
 * **使用数据库: use xxxx;**
 * 删除数据库：drop database xxxx;
 * **操作顺序：新建--->使用数据库**
+### (4)数据表操作（table）
+* 查看所有数据表：show tables;
+* **创建表：create table xxxx (id int primary key not null auto_increment,name varchar(30));**（建立了有两个变量id 和name的表 
+           格，其中id为主键，不可为空，类型int，自动增长，name为varchar类型）
+  auto_increment: 自动增长；not null：不为空；primary key：为主键；default：默认值；
