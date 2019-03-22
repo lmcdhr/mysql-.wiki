@@ -6,5 +6,13 @@
 ### (1)数据库登录退出 
 * **数据库登录：mysql -ulmc -pluomucheng** 
 * **数据库退出：exit;/quit;/ctrl+d**
+### (2)数据库信息查看
 * 显示时间，版本：select version();   select now();
 * **显示所有数据库： show databases;**
+### (3)数据库操作
+* **创建数据库: create database xxxx charset=utf8;**(charset为默认，可不写)
+* 查看创建的数据库:（可查看外键索引等信息） show create database xxxx;
+* 查看当前使用的数据库: select database();
+* **使用数据库: use xxxx;**
+* 删除数据库：drop database xxxx;
+* **操作顺序：新建--->使用数据库**
