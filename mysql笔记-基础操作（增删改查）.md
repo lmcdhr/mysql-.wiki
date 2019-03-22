@@ -3,6 +3,7 @@
 * ps:不会存储图片视频，只会有链接。
 * link: http://blog.csdn.net/anxpp/article/details/51284106
 ## 2. 数据库基础操作
+* **ps：所有mysql指令后面必须跟分号，可以分行操作（最后跟分号封装）**
 ### (1)数据库登录退出 
 * **数据库登录：mysql -ulmc -pluomucheng** 
 * **数据库退出：exit;/quit;/ctrl+d**
@@ -22,3 +23,9 @@
           （建立了有两个变量id 和name的表格，其中id为主键，不可为空，类型int，自动增长，name为varchar类型）
 * **变量定义：auto_increment: 自动增长；not null：不为空；primary key：为主键；default：默认值；decimal（5,2）一共五位，其中小数2 
   位，整数5位；enum("male","female") default"male"：枚举类型，可选为男或女，默认值为男**
+### (5)查
+* **查看所有：select * from xxxx;**
+* 查看表的创建语句：（主要用来查看表的变量定义）show create table xxxx;
+* **条件查询：select name from xxxx where id=2(查看表xxxx中id为2的name项)**
+* **变量制定别名：select name as "名字",id as "序号" from xxxx where id=2（）**
+* **变量的顺序：根据select后的出现顺序来排列**
