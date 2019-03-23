@@ -22,5 +22,12 @@
 * 简便写法：select * from students as s left join classes as c on s.cls_id =c.id;
 * select s.name as students_name,c.name as classes_name from students as s inner join classes as c on s.cls_id = c.id;
 * **ps：如果从两张表获得的项的名字一样，需要取不一样的名字来区别，否则会报错（比如s.name和c.name都叫name，需要分别取别名）** 
+### 5.内连接
+* 内部id互联：详见网上例子 google:areas.sql;
+### 6.子查询
+* 条件中项其实是另外一个sql语句形成的表；
+* 例子1：查找班级年龄最大，身高最高的学生：select name from classes where (height,age)=(select max(height),max(age) from students;)
+* 例子2： 查询班级中学生年龄>平均年龄的学生信息：select * from students where age>(select avg(age) from students);
+
 
         
